@@ -1,0 +1,10 @@
+EGF i.MX8M Mini MINA
+M:	Marco Destro <marco.destro@elettronicagf.it>
+S:	Maintained
+F:	board/egf/imx8mm_mina/
+F:	include/configs/imx8mm_mina.h
+F:	configs/mina_sd_defconfig
+F:	configs/mina_emmc_defconfig
+F:	board/egf/common/
+F:	arch/arm/dts/imx8mm-mina-u-boot.dtsi
+F:	dts/upstream/src/arm64/freescale/imx8mm-mina.dts
