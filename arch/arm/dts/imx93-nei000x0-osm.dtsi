@@ -211,14 +211,8 @@
 //=== USB1
 //=============================================================================
 &usbotg1 {
-	dr_mode = "otg";
-	hnp-disable;
-	srp-disable;
-	adp-disable;
-	usb-role-switch;
-	disable-over-current;
-	samsung,picophy-pre-emp-curr-control = <3>;
-	samsung,picophy-dc-vol-level-adjust = <7>;
+	dr_mode = "peripheral";
+	/delete-property/ usb-role-switch;
 	status = "okay";
 };
 
