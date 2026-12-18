@@ -265,10 +265,7 @@
 //=== USB1
 //=============================================================================
 &usbotg1 {
-	dr_mode = "host";
-	/delete-property/ hnp-disable;
-	/delete-property/ srp-disable;
-	/delete-property/ adp-disable;
+	dr_mode = "peripheral";
 	/delete-property/ usb-role-switch;
 	status = "okay";
 };
